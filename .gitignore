@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Packages / builds
+vose-0.0.1/
+*.tar.gz
+
+# OS
+.DS_Store

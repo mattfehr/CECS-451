@@ -1,0 +1,1 @@
+source ../cecs451-venv/Scripts/activate
